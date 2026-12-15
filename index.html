@@ -290,8 +290,8 @@
             <div class="stat-lbl" data-i18n="statCdn">External CDNs or Trackers</div>
           </div>
           <div class="stat">
-            <div class="stat-val">22</div>
-            <div class="stat-lbl" data-i18n="statTools">Public Repos · 20 Live Pages</div>
+            <div class="stat-val">24</div>
+            <div class="stat-lbl" data-i18n="statTools">Public Repos · 22 Live Pages</div>
           </div>
           <div class="stat">
             <div class="stat-val">MIT / Apache-2.0</div>
@@ -606,7 +606,7 @@
             <div>
               <div class="card-top">
                 <h3>MigrateSafe</h3>
-                <span class="tag live" data-i18n="tagLiveApp">Zero-Upload Web App</span>
+                <span class="tag step">Safety Trio · SQL</span>
               </div>
               <p data-i18n="descMigrateSafe">
                 Zero-dependency SQL migration lock &amp; data-loss linter for PostgreSQL, MySQL &amp; SQLite (18 zero-downtime rules): detects missing CONCURRENTLY/lock_timeout, TX crashes, table rewrites &amp; destructive AI-agent drops with safe Expand-Contract rewrites and CI exit-2 gating.
@@ -615,6 +615,38 @@
             <div class="links">
               <a class="btn-link primary" href="https://zoupeng-ai.github.io/migratesafe/" target="_blank" rel="noopener" data-i18n="btnMigrateSafe">Open SQL Linter &rarr;</a>
               <a class="btn-link" href="https://github.com/zoupeng-ai/migratesafe" target="_blank" rel="noopener">GitHub</a>
+            </div>
+          </article>
+
+          <article class="card">
+            <div>
+              <div class="card-top">
+                <h3>EnvDoctor</h3>
+                <span class="tag step">Safety Trio · .env</span>
+              </div>
+              <p data-i18n="descEnvDoctor">
+                100% browser-local .env &amp; docker-compose.yml secret-leak scanner, staging-vs-prod config-drift differ, and deterministic AI-share redactor — zero uploads, zero CDNs, and fail-closed CLI exit-2 hook.
+              </p>
+            </div>
+            <div class="links">
+              <a class="btn-link primary" href="https://zoupeng-ai.github.io/envdoctor/" target="_blank" rel="noopener" data-i18n="btnEnvDoctor">Open EnvDoctor &rarr;</a>
+              <a class="btn-link" href="https://github.com/zoupeng-ai/envdoctor" target="_blank" rel="noopener">GitHub</a>
+            </div>
+          </article>
+
+          <article class="card">
+            <div>
+              <div class="card-top">
+                <h3>OpenAPIGuard</h3>
+                <span class="tag step">Safety Trio · API</span>
+              </div>
+              <p data-i18n="descOpenAPIGuard">
+                Zero-upload OpenAPI 3.0/3.1 (JSON &amp; YAML) breaking-change, auth-regression &amp; OWASP API Top 10 diff auditor (16 rules): catches silent security: [] drops, PII DTO leaks, and schema breaks with automatic SemVer bump recommendation and CI exit-2 gating.
+              </p>
+            </div>
+            <div class="links">
+              <a class="btn-link primary" href="https://zoupeng-ai.github.io/openapiguard/" target="_blank" rel="noopener" data-i18n="btnOpenAPIGuard">Open API Auditor &rarr;</a>
+              <a class="btn-link" href="https://github.com/zoupeng-ai/openapiguard" target="_blank" rel="noopener">GitHub</a>
             </div>
           </article>
 
@@ -704,7 +736,7 @@
           heroDesc: '零依赖 CLI、零上传浏览器工作台、Open Agentic Web MVP 0.3 协作站点与可验签知识包 —— 让合同、密钥与账单数据始终留在本地设备。',
           statOffline: '100% 离线零上传',
           statCdn: '零外链 CDN 与追踪器',
-          statTools: '开源仓库 · 20 个在线站点',
+          statTools: '开源仓库 · 22 个在线站点',
           statLicense: '宽松开源协议',
           secFreelancer: '自由职业与独立开发上线套件（ContractLens → WorkProof → InvoiceCraft → ShipLegal）',
           secFreelancerSub: '从签约前合同防坑体检、SHA-256 Git 交付工时证明、多币种开票，到 GDPR/CCPA/PIPL 上线合规与开源声明的全流程零上传闭环。',
@@ -724,6 +756,8 @@
           btnOpenShipLegal: '打开合规套件 →',
           btnRuleSync: '打开规则同步 →',
           btnMigrateSafe: '打开 SQL 检测 →',
+          btnEnvDoctor: '打开 .env 体检 →',
+          btnOpenAPIGuard: '打开 API 审计 →',
           btnCompCraft: '打开薪酬避坑 →',
           btnSubAudit: '打开订阅体检 →',
           btnLiveAgent: '访问智能体站点 →',
@@ -739,6 +773,8 @@
           descShipLegal: '100% 离线中英双语独立开发与 SaaS 上线合规套件（GDPR/CCPA/中国个保法 PIPL 隐私政策、服务条款、退款与 SECURITY.md）+ 多语言依赖扫描 THIRD_PARTY_NOTICES.md 与 GPL/未知协议预警。',
           descRuleSync: '零依赖 AI 编程规则单一信源编译器与漂移检测器：离线将一份规范同步编译为 CLAUDE.md、AGENTS.md、.cursor/rules/*.mdc 与 Copilot 指令文件。',
           descMigrateSafe: '零依赖 PostgreSQL / MySQL / SQLite 零停机迁移锁表与防删库 Linter（18 条规则）：精准拦截漏加 CONCURRENTLY/lock_timeout、事务报错、全表重写与高危 DROP/DELETE，附一键安全改写 SQL 与 CI exit 2 门禁。',
+          descEnvDoctor: '100% 浏览器本地 .env 与 docker-compose.yml 密钥泄漏扫描、多环境配置漂移对比与 AI 排错安全脱敏器，零上传、零外链 CDN，支持 CLI exit 2 门禁。',
+          descOpenAPIGuard: '零上传 OpenAPI 3.0/3.1（JSON/YAML）破坏性变更、鉴权退化与 OWASP API Top 10 差异审计器（16 条规则）：精准拦截 security: [] 退化、敏感 DTO 泄漏与契约破坏，自动输出 SemVer 版本建议。',
           descCompCraft: '100% 浏览器本地 2026 中国年终奖个税断层避坑器（全部 6 个断层 + 全局最优拆分）、多 Offer 4 年总包与 996/40h 真实时薪对比，以及离线中英文 ATS 简历-JD 诊断。',
           descSubAudit: '100% 离线 SaaS / AI 工具与个人订阅账单审计器：本地解析 CSV 账单揪出重复扣费与僵尸续费，并生成一键退订与退款沟通话术。',
           descAgenticMesh: '遵循 Open Agentic Web MVP 0.3 的多智能体发布就绪协调站：联动本地依赖检查与协作站点许可/安全审计、内置授权卡片、BYOK 浏览器运行时与规范校验器。',
