@@ -290,8 +290,8 @@
             <div class="stat-lbl" data-i18n="statCdn">External CDNs or Trackers</div>
           </div>
           <div class="stat">
-            <div class="stat-val">37</div>
-            <div class="stat-lbl" data-i18n="statTools">Public Repos · 35 Live Pages · 12 Pro-Packs (41 Offline HTMLs)</div>
+            <div class="stat-val">41</div>
+            <div class="stat-lbl" data-i18n="statTools">Public Repos · 39 Live Pages · 12 Pro-Packs (41 Offline HTMLs)</div>
           </div>
           <div class="stat">
             <div class="stat-val">MIT / Apache-2.0</div>
@@ -889,6 +889,70 @@
               <a class="btn-link" href="https://github.com/zoupeng-ai/iamguard" target="_blank" rel="noopener">GitHub</a>
             </div>
           </article>
+
+          <article class="card">
+            <div>
+              <div class="card-top">
+                <h3>CronCraft</h3>
+                <span class="tag live" data-i18n="tagCron">Cron &amp; DST Ops</span>
+              </div>
+              <p data-i18n="descCronCraft">
+                Zero-upload multi-dialect Cron, K8s CronJob &amp; Systemd Timer debugger with real 2026 IANA DST spring-forward/fall-back pitfall detection, overlap analysis, and crontab thundering-herd simulation.
+              </p>
+            </div>
+            <div class="links">
+              <a class="btn-link primary" href="https://zoupeng-ai.github.io/croncraft/" target="_blank" rel="noopener" data-i18n="btnCronCraft">Open CronCraft &rarr;</a>
+              <a class="btn-link" href="https://github.com/zoupeng-ai/croncraft" target="_blank" rel="noopener">GitHub</a>
+            </div>
+          </article>
+
+          <article class="card">
+            <div>
+              <div class="card-top">
+                <h3>TerraformGuard</h3>
+                <span class="tag live" data-i18n="tagTf">Terraform IaC &amp; FinOps</span>
+              </div>
+              <p data-i18n="descTfGuard">
+                Zero-dependency Terraform HCL2 static security &amp; cloud cost-shock auditor (18 rules): flags 0.0.0.0/0 SSH/DB ingress, unencrypted S3/RDS, NAT/GPU bill shocks, and generates hardened HCL patches offline.
+              </p>
+            </div>
+            <div class="links">
+              <a class="btn-link primary" href="https://zoupeng-ai.github.io/tfguard/" target="_blank" rel="noopener" data-i18n="btnTfGuard">Open TerraformGuard &rarr;</a>
+              <a class="btn-link" href="https://github.com/zoupeng-ai/tfguard" target="_blank" rel="noopener">GitHub</a>
+            </div>
+          </article>
+
+          <article class="card">
+            <div>
+              <div class="card-top">
+                <h3>WebhookGuard</h3>
+                <span class="tag live" data-i18n="tagWebhook">Webhook HMAC &amp; Replay</span>
+              </div>
+              <p data-i18n="descWebhookGuard">
+                Zero-upload Stripe, GitHub, Slack, Shopify &amp; Linear/Svix HMAC webhook signature verifier (WebCrypto SubtleCrypto), timestamp replay-attack checker, and handler code security auditor.
+              </p>
+            </div>
+            <div class="links">
+              <a class="btn-link primary" href="https://zoupeng-ai.github.io/webhookguard/" target="_blank" rel="noopener" data-i18n="btnWebhookGuard">Open WebhookGuard &rarr;</a>
+              <a class="btn-link" href="https://github.com/zoupeng-ai/webhookguard" target="_blank" rel="noopener">GitHub</a>
+            </div>
+          </article>
+
+          <article class="card">
+            <div>
+              <div class="card-top">
+                <h3>GraphQLGuard</h3>
+                <span class="tag live" data-i18n="tagGraphql">GraphQL OWASP &amp; DoS</span>
+              </div>
+              <p data-i18n="descGraphqlGuard">
+                Zero-dependency GraphQL SDL, Query &amp; Server Config static security and DoS amplification auditor (16 OWASP rules): detects deep nesting, alias batching, cyclic fragments, introspection &amp; missing @auth.
+              </p>
+            </div>
+            <div class="links">
+              <a class="btn-link primary" href="https://zoupeng-ai.github.io/graphqlguard/" target="_blank" rel="noopener" data-i18n="btnGraphqlGuard">Open GraphQLGuard &rarr;</a>
+              <a class="btn-link" href="https://github.com/zoupeng-ai/graphqlguard" target="_blank" rel="noopener">GitHub</a>
+            </div>
+          </article>
         </div>
       </section>
 
@@ -944,7 +1008,7 @@
           heroDesc: '零依赖 CLI、零上传浏览器工作台、Open Agentic Web MVP 0.3 协作站点与可验签知识包 —— 让合同、密钥与账单数据始终留在本地设备。',
           statOffline: '100% 离线零上传',
           statCdn: '零外链 CDN 与追踪器',
-          statTools: '开源仓库 · 35 个在线站点 · 12 套商业包（41 离线 HTML）',
+          statTools: '开源仓库 · 39 个在线站点 · 12 套商业包（41 离线 HTML）',
           statLicense: '宽松开源协议',
           secFreelancer: '自由职业与独立开发上线套件（ContractLens → WorkProof → InvoiceCraft → ShipLegal）',
           secFreelancerSub: '从签约前合同防坑体检、SHA-256 Git 交付工时证明、多币种开票，到 GDPR/CCPA/PIPL 上线合规与开源声明的全流程零上传闭环。',
@@ -968,6 +1032,10 @@
           tagJwt: 'JWT / OIDC 零信任',
           tagCert: 'X.509 PKI 与 TLS',
           tagIam: '云原生 IAM 权限审计',
+          tagCron: 'Cron 调度与夏令时',
+          tagTf: 'Terraform 安全与 FinOps',
+          tagWebhook: 'Webhook 验签与防重放',
+          tagGraphql: 'GraphQL 安全与防 DoS',
           btnOpenAuditor: '打开合同体检台 →',
           btnOpenWorkProof: '打开交付证明台 →',
           btnInvoiceApp: '打开发票台账 →',
@@ -988,6 +1056,10 @@
           btnJwtDoctor: '打开 JWT 体检 →',
           btnCertDoctor: '打开证书审计 →',
           btnIamGuard: '打开 IAM 审计 →',
+          btnCronCraft: '打开 Cron 诊断 →',
+          btnTfGuard: '打开 Terraform 审计 →',
+          btnWebhookGuard: '打开 Webhook 验签 →',
+          btnGraphqlGuard: '打开 GraphQL 审计 →',
           btnOpenLocalPulse: '打开本地助手 →',
           btnOpenTaskForge: '打开评测基准 →',
           btnLiveAgent: '访问智能体站点 →',
@@ -1029,6 +1101,10 @@
           descJwtDoctor: '100% 离线 JWT 与 OIDC 安全审计器（16 条规则：alg:none、密钥混淆、kid 注入与弱密钥），内置浏览器原生 WebCrypto HMAC/RSA/ECDSA 验签。',
           descCertDoctor: '零依赖纯 JS ASN.1 DER X.509 证书与 PEM 证书链审计器（14 条 PKI / CA-B 规则）：离线核验 398 天有效期、弱密钥、RFC 6125 SAN 与证书链完整性。',
           descIamGuard: '零上传 AWS/GCP/Azure 云 IAM 提权链与最小权限审计器（16 条规则）：精准拦截 iam:PassRole 提权、通配符管理员权限与缺失 MFA/TLS 条件并自动生成加固策略。',
+          descCronCraft: '零上传多方言 Cron / K8s CronJob / Systemd Timer 调度诊断器，内置 2026 真实 IANA 夏令时跳过与双触发检测、任务重叠预警与午夜惊群效应仿真。',
+          descTfGuard: '零依赖 Terraform HCL2 静态安全与云账单爆炸 FinOps 审计器（18 条规则）：拦截 0.0.0.0/0 高危入站、未加密存储与 NAT/GPU 成本风险并生成一键加固 HCL。',
+          descWebhookGuard: '零上传 Stripe、GitHub、Slack、Shopify 与 Linear/Svix Webhook HMAC 浏览器原生 SubtleCrypto 验签器、时间戳重放检测与处理器安全审计台。',
+          descGraphqlGuard: '零依赖 GraphQL SDL、查询与服务端配置静态安全及 DoS 放大审计器（16 条 OWASP 规则）：精准拦截深度嵌套、别名批处理攻击、循环 Fragment 与缺失 @auth 鉴权。',
           descSentry: '接入 @sentry/node gen_ai.* Span 的多步发布分诊 AI Agent，直观暴露 >10 倍重试 Token 膨胀、静默 __proto__ 篡改与提示注入拦截。',
           descVeriGate: '基于 Atlassian Forge、Rovo Agent、Skills 与 MCP 的合规发布门禁、Teamwork Graph 审计器、职责分离校验与 SHA-256 证据账本。',
           descDealPulse: '面向企业商业团队的续约健康评分、法务/财务 SLA 瓶颈追踪、Rovo Agent + MCP 服务与高管简报自动化工具。',

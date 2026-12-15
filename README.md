@@ -1,8 +1,10 @@
 # zoupeng-ai.github.io
 
-Unified zero-CDN GitHub Pages portal showcasing all **37 public open-source repositories / 35 live GitHub Pages apps / 12 Commercial Pro-Pack ZIPs (41 offline HTML apps)** by `@zoupeng-ai` — local-first AI security, Web & Cloud Zero-Trust Security Quad, container/CI/ReDoS/LLM-eval guardrails, privacy & supply-chain compliance, backend production safety trio, freelancer protection tools, career & FinOps utilities, Open Agentic Web MVP 0.3 peer sites, ModelScope AI Open 2027 trio (Directions 3, 5 & 8), and verifiable knowledge packs:
+Unified zero-CDN GitHub Pages portal showcasing all **41 public open-source repositories / 39 live GitHub Pages apps / 12 Commercial Pro-Pack ZIPs (41 offline HTML apps)** by `@zoupeng-ai` — local-first AI security, Cloud IaC/Schedule/API Ops Quad, Web & Cloud Zero-Trust Security Quad, container/CI/ReDoS/LLM-eval guardrails, privacy & supply-chain compliance, backend production safety trio, freelancer protection tools, career & FinOps utilities, Open Agentic Web MVP 0.3 peer sites, ModelScope AI Open 2027 trio (Directions 3, 5 & 8), and verifiable knowledge packs:
 
 - **Live Portal:** https://zoupeng-ai.github.io/
+- **Cloud IaC, Schedule & API Ops Quad (`CronCraft` ↔ `TerraformGuard` ↔ `WebhookGuard` ↔ `GraphQLGuard`):**
+  - [CronCraft](https://zoupeng-ai.github.io/croncraft/) · [TerraformGuard](https://zoupeng-ai.github.io/tfguard/) · [WebhookGuard](https://zoupeng-ai.github.io/webhookguard/) · [GraphQLGuard](https://zoupeng-ai.github.io/graphqlguard/)
 - **Web & Cloud Zero-Trust Security Quad (`HeaderGuard` ↔ `JWTDoctor` ↔ `CertDoctor` ↔ `IAMGuard`):**
   - [HeaderGuard](https://zoupeng-ai.github.io/headerguard/) · [JWTDoctor](https://zoupeng-ai.github.io/jwtdoctor/) · [CertDoctor](https://zoupeng-ai.github.io/certdoctor/) · [IAMGuard](https://zoupeng-ai.github.io/iamguard/)
 - **Freelancer & Indie Launch Suite (`ContractLens` → `WorkProof` → `InvoiceCraft` → `ShipLegal`):**
