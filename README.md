@@ -1,6 +1,6 @@
 # zoupeng-ai.github.io
 
-Unified zero-CDN GitHub Pages portal showcasing all **29 public open-source repositories / 27 live GitHub Pages apps** by `@zoupeng-ai` — local-first AI security, privacy & supply-chain compliance, backend production safety trio, freelancer protection tools, career & FinOps utilities, Open Agentic Web MVP 0.3 peer sites, ModelScope AI Open 2027 trio (Directions 3, 5 & 8), and verifiable knowledge packs:
+Unified zero-CDN GitHub Pages portal showcasing all **33 public open-source repositories / 31 live GitHub Pages apps / 8 Commercial Pro-Pack ZIPs** by `@zoupeng-ai` — local-first AI security, container/CI/ReDoS/LLM-eval guardrails, privacy & supply-chain compliance, backend production safety trio, freelancer protection tools, career & FinOps utilities, Open Agentic Web MVP 0.3 peer sites, ModelScope AI Open 2027 trio (Directions 3, 5 & 8), and verifiable knowledge packs:
 
 - **Live Portal:** https://zoupeng-ai.github.io/
 - **Freelancer & Indie Launch Suite (`ContractLens` → `WorkProof` → `InvoiceCraft` → `ShipLegal`):**
@@ -9,6 +9,8 @@ Unified zero-CDN GitHub Pages portal showcasing all **29 public open-source repo
   - [MigrateSafe](https://zoupeng-ai.github.io/migratesafe/) · [EnvDoctor](https://zoupeng-ai.github.io/envdoctor/) · [OpenAPIGuard](https://zoupeng-ai.github.io/openapiguard/)
 - **Privacy & Software Supply-Chain Security (`PIIShield` · `SBOMGuard`):**
   - [PIIShield](https://zoupeng-ai.github.io/piishield/) · [SBOMGuard](https://zoupeng-ai.github.io/sbomguard/)
+- **Container, CI/CD, ReDoS & LLM Eval Guardrails (`ContainerGuard` · `EvalGate` · `ActionGuard` · `RegexSafe`):**
+  - [ContainerGuard](https://zoupeng-ai.github.io/containerguard/) · [EvalGate](https://zoupeng-ai.github.io/evalgate/) · [ActionGuard](https://zoupeng-ai.github.io/actionguard/) · [RegexSafe](https://zoupeng-ai.github.io/regexsafe/)
 - **Active Hackathon & Open-Source Competition Entries:**
   - *ModelScope AI Open 2027 Trio (D3 / D5 / D8):* [AgentWorkloadSim](https://zoupeng-ai.github.io/agent-workload-sim/) · [LocalPulse](https://zoupeng-ai.github.io/localpulse-agent/) · [TaskForge](https://zoupeng-ai.github.io/taskforge-bench/)
   - *Open Agentic Web MVP 0.3 Trio:* [AgenticMesh](https://zoupeng-ai.github.io/agentic-mesh/) · [ContractLens](https://zoupeng-ai.github.io/contractlens/) · [FlightRights](https://zoupeng-ai.github.io/flightrights/)

@@ -290,8 +290,8 @@
             <div class="stat-lbl" data-i18n="statCdn">External CDNs or Trackers</div>
           </div>
           <div class="stat">
-            <div class="stat-val">29</div>
-            <div class="stat-lbl" data-i18n="statTools">Public Repos · 27 Live Pages</div>
+            <div class="stat-val">33</div>
+            <div class="stat-lbl" data-i18n="statTools">Public Repos · 31 Live Pages · 8 Pro-Packs</div>
           </div>
           <div class="stat">
             <div class="stat-val">MIT / Apache-2.0</div>
@@ -761,6 +761,70 @@
               <a class="btn-link" href="https://github.com/zoupeng-ai/sbomguard" target="_blank" rel="noopener">GitHub</a>
             </div>
           </article>
+
+          <article class="card">
+            <div>
+              <div class="card-top">
+                <h3>ContainerGuard</h3>
+                <span class="tag live" data-i18n="tagContainer">Container &amp; K8s CIS</span>
+              </div>
+              <p data-i18n="descContainerGuard">
+                Zero-upload Dockerfile, Kubernetes YAML &amp; Docker Compose CIS security &amp; layer-cache auditor: flags root users, privileged pods, hostPath/Docker socket mounts, unpinned images &amp; secret ARG/ENV leaks with hardened multi-stage rewrites and CI exit-2 gating.
+              </p>
+            </div>
+            <div class="links">
+              <a class="btn-link primary" href="https://zoupeng-ai.github.io/containerguard/" target="_blank" rel="noopener" data-i18n="btnContainerGuard">Open ContainerGuard &rarr;</a>
+              <a class="btn-link" href="https://github.com/zoupeng-ai/containerguard" target="_blank" rel="noopener">GitHub</a>
+            </div>
+          </article>
+
+          <article class="card">
+            <div>
+              <div class="card-top">
+                <h3>EvalGate</h3>
+                <span class="tag live" data-i18n="tagEval">LLM Eval &amp; FinOps</span>
+              </div>
+              <p data-i18n="descEvalGate">
+                Zero-upload offline LLM &amp; agent regression gate, golden-set JSON Schema / assertion A/B diff evaluator, and p95 latency &amp; USD token-cost drift blocker with PR Markdown reports and CI exit-2 gating.
+              </p>
+            </div>
+            <div class="links">
+              <a class="btn-link primary" href="https://zoupeng-ai.github.io/evalgate/" target="_blank" rel="noopener" data-i18n="btnEvalGate">Open EvalGate &rarr;</a>
+              <a class="btn-link" href="https://github.com/zoupeng-ai/evalgate" target="_blank" rel="noopener">GitHub</a>
+            </div>
+          </article>
+
+          <article class="card">
+            <div>
+              <div class="card-top">
+                <h3>ActionGuard</h3>
+                <span class="tag live" data-i18n="tagCiSecurity">GitHub Actions Sec</span>
+              </div>
+              <p data-i18n="descActionGuard">
+                Zero-upload GitHub Actions workflow security, script-injection, pull_request_target pwn-request, SHA-pinning &amp; CI FinOps auditor: catches unpinned actions, excessive permissions &amp; secret exfiltration with hardened YAML diffs.
+              </p>
+            </div>
+            <div class="links">
+              <a class="btn-link primary" href="https://zoupeng-ai.github.io/actionguard/" target="_blank" rel="noopener" data-i18n="btnActionGuard">Open ActionGuard &rarr;</a>
+              <a class="btn-link" href="https://github.com/zoupeng-ai/actionguard" target="_blank" rel="noopener">GitHub</a>
+            </div>
+          </article>
+
+          <article class="card">
+            <div>
+              <div class="card-top">
+                <h3>RegexSafe</h3>
+                <span class="tag live" data-i18n="tagRegex">ReDoS AST &amp; NFA</span>
+              </div>
+              <p data-i18n="descRegexSafe">
+                Zero-upload AST-based ReDoS catastrophic-backtracking auditor, step-capped NFA witness simulator &amp; multi-file codebase scanner: proves super-linear backtracking with deterministic exploit witnesses and safe linear-time rewrites.
+              </p>
+            </div>
+            <div class="links">
+              <a class="btn-link primary" href="https://zoupeng-ai.github.io/regexsafe/" target="_blank" rel="noopener" data-i18n="btnRegexSafe">Open RegexSafe &rarr;</a>
+              <a class="btn-link" href="https://github.com/zoupeng-ai/regexsafe" target="_blank" rel="noopener">GitHub</a>
+            </div>
+          </article>
         </div>
       </section>
 
@@ -816,7 +880,7 @@
           heroDesc: '零依赖 CLI、零上传浏览器工作台、Open Agentic Web MVP 0.3 协作站点与可验签知识包 —— 让合同、密钥与账单数据始终留在本地设备。',
           statOffline: '100% 离线零上传',
           statCdn: '零外链 CDN 与追踪器',
-          statTools: '开源仓库 · 27 个在线站点',
+          statTools: '开源仓库 · 31 个在线站点 · 8 套商业包',
           statLicense: '宽松开源协议',
           secFreelancer: '自由职业与独立开发上线套件（ContractLens → WorkProof → InvoiceCraft → ShipLegal）',
           secFreelancerSub: '从签约前合同防坑体检、SHA-256 Git 交付工时证明、多币种开票，到 GDPR/CCPA/PIPL 上线合规与开源声明的全流程零上传闭环。',
@@ -832,6 +896,10 @@
           tagSecurity: 'MCP 安全审计',
           tagPrivacy: '隐私与 LLM 安全',
           tagSupplyChain: '供应链与 CRA 合规',
+          tagContainer: '容器与 K8s CIS',
+          tagEval: 'LLM 评测与成本门禁',
+          tagCiSecurity: 'CI/CD 工作流安全',
+          tagRegex: 'ReDoS AST 与 NFA',
           btnOpenAuditor: '打开合同体检台 →',
           btnOpenWorkProof: '打开交付证明台 →',
           btnInvoiceApp: '打开发票台账 →',
@@ -844,6 +912,10 @@
           btnSubAudit: '打开订阅体检 →',
           btnPiiShield: '打开隐私脱敏 →',
           btnSbomGuard: '打开 SBOM 审计 →',
+          btnContainerGuard: '打开容器审计 →',
+          btnEvalGate: '打开评测门禁 →',
+          btnActionGuard: '打开 CI 审计 →',
+          btnRegexSafe: '打开正则防雪崩 →',
           btnOpenLocalPulse: '打开本地助手 →',
           btnOpenTaskForge: '打开评测基准 →',
           btnLiveAgent: '访问智能体站点 →',
@@ -877,6 +949,10 @@
           descTaskForge: '魔搭 AI Open 2027 方向 8（OpenDCAI）作品：可重置长程 Agent 任务合成器与 Fail-Before/Pass-After 验证框架，将真实 Git 工作区转为防污染指纹基准（8/8 零泄漏重置验证）。',
           descPiiShield: '零上传校验算法核验 PII 与密钥脱敏器（中国身份证 GB 11643-1999、Luhn 银行卡、IBAN Mod-97、手机号、邮箱与 API 密钥），对雪花 ID 零误杀，支持一键本地可逆 LLM 提示词还原。',
           descSbomGuard: '零上传离线 CycloneDX 1.5 与 SPDX 2.3 SBOM 生成器、AGPL/GPL/SSPL/BUSL 传染性开源协议门禁与 Damerau-Levenshtein 依赖名拼写仿冒供应链审计器（覆盖 npm / Python / Go / Rust）。',
+          descContainerGuard: '零上传 Dockerfile、Kubernetes YAML 与 Docker Compose CIS 安全及缓存分层审计器：拦截 root 运行、特权容器、Docker Socket 挂载、未锁版本镜像与密钥泄漏，提供多阶段加固改写与 CI exit 2 门禁。',
+          descEvalGate: '零上传离线 LLM 与 Agent 回归门禁：基于黄金集 JSON Schema / 断言进行 A/B 差异评测，拦截准确率回退、p95 延迟与美元成本漂移并输出 PR Markdown 报告。',
+          descActionGuard: '零上传 GitHub Actions 工作流安全、脚本注入、pull_request_target 提权、SHA 锁版本与 CI FinOps 审计器，精准拦截高危权限与密钥外泄风险。',
+          descRegexSafe: '零上传 AST 正则 ReDoS 灾难性回溯审计器、步数受限 NFA 攻击样本仿真器与代码库扫描工具：可确定性复现指数回溯并给出线性时间安全改写。',
           descSentry: '接入 @sentry/node gen_ai.* Span 的多步发布分诊 AI Agent，直观暴露 >10 倍重试 Token 膨胀、静默 __proto__ 篡改与提示注入拦截。',
           descVeriGate: '基于 Atlassian Forge、Rovo Agent、Skills 与 MCP 的合规发布门禁、Teamwork Graph 审计器、职责分离校验与 SHA-256 证据账本。',
           descDealPulse: '面向企业商业团队的续约健康评分、法务/财务 SLA 瓶颈追踪、Rovo Agent + MCP 服务与高管简报自动化工具。',
