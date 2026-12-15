@@ -1,8 +1,10 @@
 # zoupeng-ai.github.io
 
-Unified zero-CDN GitHub Pages portal showcasing all **33 public open-source repositories / 31 live GitHub Pages apps / 8 Commercial Pro-Pack ZIPs** by `@zoupeng-ai` — local-first AI security, container/CI/ReDoS/LLM-eval guardrails, privacy & supply-chain compliance, backend production safety trio, freelancer protection tools, career & FinOps utilities, Open Agentic Web MVP 0.3 peer sites, ModelScope AI Open 2027 trio (Directions 3, 5 & 8), and verifiable knowledge packs:
+Unified zero-CDN GitHub Pages portal showcasing all **37 public open-source repositories / 35 live GitHub Pages apps / 12 Commercial Pro-Pack ZIPs (41 offline HTML apps)** by `@zoupeng-ai` — local-first AI security, Web & Cloud Zero-Trust Security Quad, container/CI/ReDoS/LLM-eval guardrails, privacy & supply-chain compliance, backend production safety trio, freelancer protection tools, career & FinOps utilities, Open Agentic Web MVP 0.3 peer sites, ModelScope AI Open 2027 trio (Directions 3, 5 & 8), and verifiable knowledge packs:
 
 - **Live Portal:** https://zoupeng-ai.github.io/
+- **Web & Cloud Zero-Trust Security Quad (`HeaderGuard` ↔ `JWTDoctor` ↔ `CertDoctor` ↔ `IAMGuard`):**
+  - [HeaderGuard](https://zoupeng-ai.github.io/headerguard/) · [JWTDoctor](https://zoupeng-ai.github.io/jwtdoctor/) · [CertDoctor](https://zoupeng-ai.github.io/certdoctor/) · [IAMGuard](https://zoupeng-ai.github.io/iamguard/)
 - **Freelancer & Indie Launch Suite (`ContractLens` → `WorkProof` → `InvoiceCraft` → `ShipLegal`):**
   - [ContractLens](https://zoupeng-ai.github.io/contractlens/) · [WorkProof](https://zoupeng-ai.github.io/workproof/) · [InvoiceCraft](https://zoupeng-ai.github.io/invoicecraft/) · [ShipLegal](https://zoupeng-ai.github.io/shiplegal/)
 - **Backend & DevOps Production Safety Trio (`MigrateSafe` ↔ `EnvDoctor` ↔ `OpenAPIGuard`):**

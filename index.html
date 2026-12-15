@@ -290,8 +290,8 @@
             <div class="stat-lbl" data-i18n="statCdn">External CDNs or Trackers</div>
           </div>
           <div class="stat">
-            <div class="stat-val">33</div>
-            <div class="stat-lbl" data-i18n="statTools">Public Repos · 31 Live Pages · 8 Pro-Packs</div>
+            <div class="stat-val">37</div>
+            <div class="stat-lbl" data-i18n="statTools">Public Repos · 35 Live Pages · 12 Pro-Packs (41 Offline HTMLs)</div>
           </div>
           <div class="stat">
             <div class="stat-val">MIT / Apache-2.0</div>
@@ -825,6 +825,70 @@
               <a class="btn-link" href="https://github.com/zoupeng-ai/regexsafe" target="_blank" rel="noopener">GitHub</a>
             </div>
           </article>
+
+          <article class="card">
+            <div>
+              <div class="card-top">
+                <h3>HeaderGuard</h3>
+                <span class="tag live" data-i18n="tagHeaders">HTTP Headers &amp; CSP</span>
+              </div>
+              <p data-i18n="descHeaderGuard">
+                Zero-upload HTTP security headers, CSP, HSTS, CORS &amp; Set-Cookie auditor (16 rules) with 1-click Grade A+ hardened Nginx, Caddy, Apache &amp; Cloudflare Workers config generators and CI exit-2 gating.
+              </p>
+            </div>
+            <div class="links">
+              <a class="btn-link primary" href="https://zoupeng-ai.github.io/headerguard/" target="_blank" rel="noopener" data-i18n="btnHeaderGuard">Open HeaderGuard &rarr;</a>
+              <a class="btn-link" href="https://github.com/zoupeng-ai/headerguard" target="_blank" rel="noopener">GitHub</a>
+            </div>
+          </article>
+
+          <article class="card">
+            <div>
+              <div class="card-top">
+                <h3>JWTDoctor</h3>
+                <span class="tag live" data-i18n="tagJwt">JWT / OIDC Zero-Trust</span>
+              </div>
+              <p data-i18n="descJwtDoctor">
+                100% offline JWT &amp; OIDC security auditor with 16 rules (alg:none, HS/RS key confusion, kid injection, weak secrets, missing exp/aud/iss) and real browser WebCrypto HMAC/RSA/ECDSA signature verification.
+              </p>
+            </div>
+            <div class="links">
+              <a class="btn-link primary" href="https://zoupeng-ai.github.io/jwtdoctor/" target="_blank" rel="noopener" data-i18n="btnJwtDoctor">Open JWTDoctor &rarr;</a>
+              <a class="btn-link" href="https://github.com/zoupeng-ai/jwtdoctor" target="_blank" rel="noopener">GitHub</a>
+            </div>
+          </article>
+
+          <article class="card">
+            <div>
+              <div class="card-top">
+                <h3>CertDoctor</h3>
+                <span class="tag live" data-i18n="tagCert">X.509 PKI &amp; TLS</span>
+              </div>
+              <p data-i18n="descCertDoctor">
+                Zero-dependency pure-JS ASN.1 DER X.509 certificate &amp; PEM chain auditor (14 PKI / CA-Browser Forum rules): verifies 398-day validity limits, SHA-1/weak RSA keys, RFC 6125 SANs, and full chain ordering offline.
+              </p>
+            </div>
+            <div class="links">
+              <a class="btn-link primary" href="https://zoupeng-ai.github.io/certdoctor/" target="_blank" rel="noopener" data-i18n="btnCertDoctor">Open CertDoctor &rarr;</a>
+              <a class="btn-link" href="https://github.com/zoupeng-ai/certdoctor" target="_blank" rel="noopener">GitHub</a>
+            </div>
+          </article>
+
+          <article class="card">
+            <div>
+              <div class="card-top">
+                <h3>IAMGuard</h3>
+                <span class="tag live" data-i18n="tagIam">Cloud IAM Security</span>
+              </div>
+              <p data-i18n="descIamGuard">
+                Zero-upload AWS, GCP &amp; Azure IAM policy privilege-escalation &amp; least-privilege auditor (16 rules): flags iam:PassRole chains, wildcard AdministratorAccess, missing MFA/SecureTransport &amp; auto-generates scoped fixes.
+              </p>
+            </div>
+            <div class="links">
+              <a class="btn-link primary" href="https://zoupeng-ai.github.io/iamguard/" target="_blank" rel="noopener" data-i18n="btnIamGuard">Open IAMGuard &rarr;</a>
+              <a class="btn-link" href="https://github.com/zoupeng-ai/iamguard" target="_blank" rel="noopener">GitHub</a>
+            </div>
+          </article>
         </div>
       </section>
 
@@ -880,7 +944,7 @@
           heroDesc: '零依赖 CLI、零上传浏览器工作台、Open Agentic Web MVP 0.3 协作站点与可验签知识包 —— 让合同、密钥与账单数据始终留在本地设备。',
           statOffline: '100% 离线零上传',
           statCdn: '零外链 CDN 与追踪器',
-          statTools: '开源仓库 · 31 个在线站点 · 8 套商业包',
+          statTools: '开源仓库 · 35 个在线站点 · 12 套商业包（41 离线 HTML）',
           statLicense: '宽松开源协议',
           secFreelancer: '自由职业与独立开发上线套件（ContractLens → WorkProof → InvoiceCraft → ShipLegal）',
           secFreelancerSub: '从签约前合同防坑体检、SHA-256 Git 交付工时证明、多币种开票，到 GDPR/CCPA/PIPL 上线合规与开源声明的全流程零上传闭环。',
@@ -900,6 +964,10 @@
           tagEval: 'LLM 评测与成本门禁',
           tagCiSecurity: 'CI/CD 工作流安全',
           tagRegex: 'ReDoS AST 与 NFA',
+          tagHeaders: 'HTTP 响应头与 CSP',
+          tagJwt: 'JWT / OIDC 零信任',
+          tagCert: 'X.509 PKI 与 TLS',
+          tagIam: '云原生 IAM 权限审计',
           btnOpenAuditor: '打开合同体检台 →',
           btnOpenWorkProof: '打开交付证明台 →',
           btnInvoiceApp: '打开发票台账 →',
@@ -916,6 +984,10 @@
           btnEvalGate: '打开评测门禁 →',
           btnActionGuard: '打开 CI 审计 →',
           btnRegexSafe: '打开正则防雪崩 →',
+          btnHeaderGuard: '打开响应头审计 →',
+          btnJwtDoctor: '打开 JWT 体检 →',
+          btnCertDoctor: '打开证书审计 →',
+          btnIamGuard: '打开 IAM 审计 →',
           btnOpenLocalPulse: '打开本地助手 →',
           btnOpenTaskForge: '打开评测基准 →',
           btnLiveAgent: '访问智能体站点 →',
@@ -953,6 +1025,10 @@
           descEvalGate: '零上传离线 LLM 与 Agent 回归门禁：基于黄金集 JSON Schema / 断言进行 A/B 差异评测，拦截准确率回退、p95 延迟与美元成本漂移并输出 PR Markdown 报告。',
           descActionGuard: '零上传 GitHub Actions 工作流安全、脚本注入、pull_request_target 提权、SHA 锁版本与 CI FinOps 审计器，精准拦截高危权限与密钥外泄风险。',
           descRegexSafe: '零上传 AST 正则 ReDoS 灾难性回溯审计器、步数受限 NFA 攻击样本仿真器与代码库扫描工具：可确定性复现指数回溯并给出线性时间安全改写。',
+          descHeaderGuard: '零上传 HTTP 安全响应头、CSP、HSTS、CORS 与 Set-Cookie 审计器（16 条规则），一键生成 Grade A+ 加固 Nginx、Caddy、Apache 与 Cloudflare Workers 配置。',
+          descJwtDoctor: '100% 离线 JWT 与 OIDC 安全审计器（16 条规则：alg:none、密钥混淆、kid 注入与弱密钥），内置浏览器原生 WebCrypto HMAC/RSA/ECDSA 验签。',
+          descCertDoctor: '零依赖纯 JS ASN.1 DER X.509 证书与 PEM 证书链审计器（14 条 PKI / CA-B 规则）：离线核验 398 天有效期、弱密钥、RFC 6125 SAN 与证书链完整性。',
+          descIamGuard: '零上传 AWS/GCP/Azure 云 IAM 提权链与最小权限审计器（16 条规则）：精准拦截 iam:PassRole 提权、通配符管理员权限与缺失 MFA/TLS 条件并自动生成加固策略。',
           descSentry: '接入 @sentry/node gen_ai.* Span 的多步发布分诊 AI Agent，直观暴露 >10 倍重试 Token 膨胀、静默 __proto__ 篡改与提示注入拦截。',
           descVeriGate: '基于 Atlassian Forge、Rovo Agent、Skills 与 MCP 的合规发布门禁、Teamwork Graph 审计器、职责分离校验与 SHA-256 证据账本。',
           descDealPulse: '面向企业商业团队的续约健康评分、法务/财务 SLA 瓶颈追踪、Rovo Agent + MCP 服务与高管简报自动化工具。',
