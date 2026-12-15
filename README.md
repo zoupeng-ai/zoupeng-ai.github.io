@@ -1,8 +1,10 @@
 # zoupeng-ai.github.io
 
-Unified zero-CDN GitHub Pages portal showcasing all **41 public open-source repositories / 39 live GitHub Pages apps / 12 Commercial Pro-Pack ZIPs (41 offline HTML apps)** by `@zoupeng-ai` — local-first AI security, Cloud IaC/Schedule/API Ops Quad, Web & Cloud Zero-Trust Security Quad, container/CI/ReDoS/LLM-eval guardrails, privacy & supply-chain compliance, backend production safety trio, freelancer protection tools, career & FinOps utilities, Open Agentic Web MVP 0.3 peer sites, ModelScope AI Open 2027 trio (Directions 3, 5 & 8), and verifiable knowledge packs:
+Unified zero-CDN GitHub Pages portal showcasing all **45 public open-source repositories / 43 live GitHub Pages apps / 13 Commercial Pro-Pack ZIPs (44 offline HTML apps)** by `@zoupeng-ai` — local-first AI security, Edge/DNS/K8s/Host Zero-Trust Quad, Cloud IaC/Schedule/API Ops Quad, Web & Cloud Zero-Trust Security Quad, container/CI/ReDoS/LLM-eval guardrails, privacy & supply-chain compliance, backend production safety trio, freelancer protection tools, career & FinOps utilities, Open Agentic Web MVP 0.3 peer sites, ModelScope AI Open 2027 trio (Directions 3, 5 & 8), and verifiable knowledge packs:
 
 - **Live Portal:** https://zoupeng-ai.github.io/
+- **Edge, DNS, K8s & Host Zero-Trust Quad (`NginxGuard` ↔ `DMARCGuard` ↔ `RBACGuard` ↔ `SSHDoctor`):**
+  - [NginxGuard](https://zoupeng-ai.github.io/nginxguard/) · [DMARCGuard](https://zoupeng-ai.github.io/dmarcguard/) · [RBACGuard](https://zoupeng-ai.github.io/rbacguard/) · [SSHDoctor](https://zoupeng-ai.github.io/sshdoctor/)
 - **Cloud IaC, Schedule & API Ops Quad (`CronCraft` ↔ `TerraformGuard` ↔ `WebhookGuard` ↔ `GraphQLGuard`):**
   - [CronCraft](https://zoupeng-ai.github.io/croncraft/) · [TerraformGuard](https://zoupeng-ai.github.io/tfguard/) · [WebhookGuard](https://zoupeng-ai.github.io/webhookguard/) · [GraphQLGuard](https://zoupeng-ai.github.io/graphqlguard/)
 - **Web & Cloud Zero-Trust Security Quad (`HeaderGuard` ↔ `JWTDoctor` ↔ `CertDoctor` ↔ `IAMGuard`):**

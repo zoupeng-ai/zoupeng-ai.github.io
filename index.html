@@ -290,8 +290,8 @@
             <div class="stat-lbl" data-i18n="statCdn">External CDNs or Trackers</div>
           </div>
           <div class="stat">
-            <div class="stat-val">41</div>
-            <div class="stat-lbl" data-i18n="statTools">Public Repos · 39 Live Pages · 12 Pro-Packs (41 Offline HTMLs)</div>
+            <div class="stat-val">45</div>
+            <div class="stat-lbl" data-i18n="statTools">Public Repos · 43 Live Pages · 13 Pro-Packs (44 Offline HTMLs)</div>
           </div>
           <div class="stat">
             <div class="stat-val">MIT / Apache-2.0</div>
@@ -953,6 +953,70 @@
               <a class="btn-link" href="https://github.com/zoupeng-ai/graphqlguard" target="_blank" rel="noopener">GitHub</a>
             </div>
           </article>
+
+          <article class="card">
+            <div>
+              <div class="card-top">
+                <h3>NginxGuard</h3>
+                <span class="tag live" data-i18n="tagNginx">NGINX AST &amp; Edge</span>
+              </div>
+              <p data-i18n="descNginxGuard">
+                Zero-dependency NGINX security &amp; reverse-proxy AST auditor (18 rules NGX001–NGX018): catches Off-by-Slash alias path traversal, add_header silent wipeout, $uri CRLF injection, proxy_pass SSRF &amp; weak TLS.
+              </p>
+            </div>
+            <div class="links">
+              <a class="btn-link primary" href="https://zoupeng-ai.github.io/nginxguard/" target="_blank" rel="noopener" data-i18n="btnNginxGuard">Open NginxGuard &rarr;</a>
+              <a class="btn-link" href="https://github.com/zoupeng-ai/nginxguard" target="_blank" rel="noopener">GitHub</a>
+            </div>
+          </article>
+
+          <article class="card">
+            <div>
+              <div class="card-top">
+                <h3>DMARCGuard</h3>
+                <span class="tag live" data-i18n="tagDmarc">SPF / DKIM / DMARC</span>
+              </div>
+              <p data-i18n="descDmarcGuard">
+                Zero-dependency email &amp; DNS security auditor (18 RFC rules): expands SPF 10-lookup budgets, decodes real ASN.1 DER RSA/Ed25519 DKIM public keys, and audits DMARC, MTA-STS &amp; CAA records offline.
+              </p>
+            </div>
+            <div class="links">
+              <a class="btn-link primary" href="https://zoupeng-ai.github.io/dmarcguard/" target="_blank" rel="noopener" data-i18n="btnDmarcGuard">Open DMARCGuard &rarr;</a>
+              <a class="btn-link" href="https://github.com/zoupeng-ai/dmarcguard" target="_blank" rel="noopener">GitHub</a>
+            </div>
+          </article>
+
+          <article class="card">
+            <div>
+              <div class="card-top">
+                <h3>RBACGuard</h3>
+                <span class="tag live" data-i18n="tagRbac">K8s RBAC Attack Graph</span>
+              </div>
+              <p data-i18n="descRbacGuard">
+                Zero-dependency Kubernetes RBAC privilege-escalation &amp; attack-graph auditor (18 rules): flags cluster-admin bindings, pods/exec, wildcard secrets, escalate/bind/impersonate chains &amp; generates least-privilege YAML.
+              </p>
+            </div>
+            <div class="links">
+              <a class="btn-link primary" href="https://zoupeng-ai.github.io/rbacguard/" target="_blank" rel="noopener" data-i18n="btnRbacGuard">Open RBACGuard &rarr;</a>
+              <a class="btn-link" href="https://github.com/zoupeng-ai/rbacguard" target="_blank" rel="noopener">GitHub</a>
+            </div>
+          </article>
+
+          <article class="card">
+            <div>
+              <div class="card-top">
+                <h3>SSHDoctor</h3>
+                <span class="tag live" data-i18n="tagSsh">OpenSSH CIS &amp; RFC 4253</span>
+              </div>
+              <p data-i18n="descSshDoctor">
+                Zero-dependency OpenSSH sshd_config, ~/.ssh/config &amp; RFC 4253 wire-format authorized_keys CIS auditor (18 rules): verifies exact RSA/Ed25519 key bit lengths, weak KEX/ciphers, root login &amp; agent forwarding.
+              </p>
+            </div>
+            <div class="links">
+              <a class="btn-link primary" href="https://zoupeng-ai.github.io/sshdoctor/" target="_blank" rel="noopener" data-i18n="btnSshDoctor">Open SSHDoctor &rarr;</a>
+              <a class="btn-link" href="https://github.com/zoupeng-ai/sshdoctor" target="_blank" rel="noopener">GitHub</a>
+            </div>
+          </article>
         </div>
       </section>
 
@@ -1008,7 +1072,7 @@
           heroDesc: '零依赖 CLI、零上传浏览器工作台、Open Agentic Web MVP 0.3 协作站点与可验签知识包 —— 让合同、密钥与账单数据始终留在本地设备。',
           statOffline: '100% 离线零上传',
           statCdn: '零外链 CDN 与追踪器',
-          statTools: '开源仓库 · 39 个在线站点 · 12 套商业包（41 离线 HTML）',
+          statTools: '开源仓库 · 43 个在线站点 · 13 套商业包（44 离线 HTML）',
           statLicense: '宽松开源协议',
           secFreelancer: '自由职业与独立开发上线套件（ContractLens → WorkProof → InvoiceCraft → ShipLegal）',
           secFreelancerSub: '从签约前合同防坑体检、SHA-256 Git 交付工时证明、多币种开票，到 GDPR/CCPA/PIPL 上线合规与开源声明的全流程零上传闭环。',
@@ -1036,6 +1100,10 @@
           tagTf: 'Terraform 安全与 FinOps',
           tagWebhook: 'Webhook 验签与防重放',
           tagGraphql: 'GraphQL 安全与防 DoS',
+          tagNginx: 'NGINX AST 与边缘安全',
+          tagDmarc: 'SPF / DKIM / DMARC',
+          tagRbac: 'K8s RBAC 提权图',
+          tagSsh: 'OpenSSH CIS 与密钥审计',
           btnOpenAuditor: '打开合同体检台 →',
           btnOpenWorkProof: '打开交付证明台 →',
           btnInvoiceApp: '打开发票台账 →',
@@ -1060,6 +1128,10 @@
           btnTfGuard: '打开 Terraform 审计 →',
           btnWebhookGuard: '打开 Webhook 验签 →',
           btnGraphqlGuard: '打开 GraphQL 审计 →',
+          btnNginxGuard: '打开 NginxGuard →',
+          btnDmarcGuard: '打开 DMARCGuard →',
+          btnRbacGuard: '打开 RBACGuard →',
+          btnSshDoctor: '打开 SSHDoctor →',
           btnOpenLocalPulse: '打开本地助手 →',
           btnOpenTaskForge: '打开评测基准 →',
           btnLiveAgent: '访问智能体站点 →',
@@ -1105,6 +1177,10 @@
           descTfGuard: '零依赖 Terraform HCL2 静态安全与云账单爆炸 FinOps 审计器（18 条规则）：拦截 0.0.0.0/0 高危入站、未加密存储与 NAT/GPU 成本风险并生成一键加固 HCL。',
           descWebhookGuard: '零上传 Stripe、GitHub、Slack、Shopify 与 Linear/Svix Webhook HMAC 浏览器原生 SubtleCrypto 验签器、时间戳重放检测与处理器安全审计台。',
           descGraphqlGuard: '零依赖 GraphQL SDL、查询与服务端配置静态安全及 DoS 放大审计器（16 条 OWASP 规则）：精准拦截深度嵌套、别名批处理攻击、循环 Fragment 与缺失 @auth 鉴权。',
+          descNginxGuard: '零依赖 NGINX 安全与反向代理 AST 审计器（18 条规则 NGX001–NGX018）：精准拦截 Off-by-Slash 路径穿越、add_header 继承静默丢失、$uri CRLF 注入、proxy_pass SSRF 与弱 TLS。',
+          descDmarcGuard: '零依赖邮件与 DNS 安全审计器（18 条 RFC 规则）：展开 SPF 10 次查询预算、纯 JS 解码 ASN.1 DER RSA/Ed25519 DKIM 公钥并审计 DMARC、MTA-STS 与 CAA 记录。',
+          descRbacGuard: '零依赖 Kubernetes RBAC 提权链与攻击图审计器（18 条规则）：拦截 cluster-admin 绑定、pods/exec、通配符 Secrets 与 escalate/bind/impersonate 提权链并生成最小权限 YAML。',
+          descSshDoctor: '零依赖 OpenSSH sshd_config、~/.ssh/config 与 RFC 4253 二进制 authorized_keys CIS 审计器（18 条规则）：精确解码 RSA/Ed25519 密钥位长并拦截弱算法、root 登录与转发风险。',
           descSentry: '接入 @sentry/node gen_ai.* Span 的多步发布分诊 AI Agent，直观暴露 >10 倍重试 Token 膨胀、静默 __proto__ 篡改与提示注入拦截。',
           descVeriGate: '基于 Atlassian Forge、Rovo Agent、Skills 与 MCP 的合规发布门禁、Teamwork Graph 审计器、职责分离校验与 SHA-256 证据账本。',
           descDealPulse: '面向企业商业团队的续约健康评分、法务/财务 SLA 瓶颈追踪、Rovo Agent + MCP 服务与高管简报自动化工具。',
