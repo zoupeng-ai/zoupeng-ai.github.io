@@ -290,8 +290,8 @@
             <div class="stat-lbl" data-i18n="statCdn">External CDNs or Trackers</div>
           </div>
           <div class="stat">
-            <div class="stat-val">45</div>
-            <div class="stat-lbl" data-i18n="statTools">Public Repos · 43 Live Pages · 13 Pro-Packs (44 Offline HTMLs)</div>
+            <div class="stat-val">49</div>
+            <div class="stat-lbl" data-i18n="statTools">Public Repos · 47 Live Pages · 13 Pro-Packs (44 Offline HTMLs)</div>
           </div>
           <div class="stat">
             <div class="stat-val">MIT / Apache-2.0</div>
@@ -1017,6 +1017,70 @@
               <a class="btn-link" href="https://github.com/zoupeng-ai/sshdoctor" target="_blank" rel="noopener">GitHub</a>
             </div>
           </article>
+
+          <article class="card">
+            <div>
+              <div class="card-top">
+                <h3>PGDoctor</h3>
+                <span class="tag live" data-i18n="tagPg">PostgreSQL OOM &amp; HBA</span>
+              </div>
+              <p data-i18n="descPgDoctor">
+                Zero-dependency PostgreSQL postgresql.conf + pg_hba.conf security, OOM memory ledger &amp; WAL tuning auditor (18 rules PG001–PG018) with hardware-aware Grade A+ PGTune generator.
+              </p>
+            </div>
+            <div class="links">
+              <a class="btn-link primary" href="https://zoupeng-ai.github.io/pgdoctor/" target="_blank" rel="noopener" data-i18n="btnPgDoctor">Open PGDoctor &rarr;</a>
+              <a class="btn-link" href="https://github.com/zoupeng-ai/pgdoctor" target="_blank" rel="noopener">GitHub</a>
+            </div>
+          </article>
+
+          <article class="card">
+            <div>
+              <div class="card-top">
+                <h3>NetPolGuard</h3>
+                <span class="tag live" data-i18n="tagNetPol">K8s Zero-Trust &amp; IMDS</span>
+              </div>
+              <p data-i18n="descNetPolGuard">
+                Zero-dependency Kubernetes NetworkPolicy isolation, Cloud IMDS SSRF (169.254.169.254 / fd00:ec2::254) &amp; DNS outage trap auditor (16 rules NP001–NP016) with Zero-Trust 3-pack YAML generator.
+              </p>
+            </div>
+            <div class="links">
+              <a class="btn-link primary" href="https://zoupeng-ai.github.io/netpolguard/" target="_blank" rel="noopener" data-i18n="btnNetPolGuard">Open NetPolGuard &rarr;</a>
+              <a class="btn-link" href="https://github.com/zoupeng-ai/netpolguard" target="_blank" rel="noopener">GitHub</a>
+            </div>
+          </article>
+
+          <article class="card">
+            <div>
+              <div class="card-top">
+                <h3>RedisDoctor</h3>
+                <span class="tag live" data-i18n="tagRedis">Redis / Valkey CoW OOM</span>
+              </div>
+              <p data-i18n="descRedisDoctor">
+                Zero-dependency Redis &amp; Valkey redis.conf + users.acl security, CoW fork OOM accounting &amp; latency auditor (18 rules RD001–RD018) with workload-aware hardened config generator.
+              </p>
+            </div>
+            <div class="links">
+              <a class="btn-link primary" href="https://zoupeng-ai.github.io/redisdoctor/" target="_blank" rel="noopener" data-i18n="btnRedisDoctor">Open RedisDoctor &rarr;</a>
+              <a class="btn-link" href="https://github.com/zoupeng-ai/redisdoctor" target="_blank" rel="noopener">GitHub</a>
+            </div>
+          </article>
+
+          <article class="card">
+            <div>
+              <div class="card-top">
+                <h3>MySQLDoctor</h3>
+                <span class="tag live" data-i18n="tagMysql">MySQL / InnoDB &amp; ACID</span>
+              </div>
+              <p data-i18n="descMysqlDoctor">
+                Zero-dependency MySQL 8.0/8.4 &amp; MariaDB my.cnf security, InnoDB + per-thread OOM bomb &amp; Dual-1 ACID durability auditor (18 rules MY001–MY018) with hardware-aware Grade A+ tuner.
+              </p>
+            </div>
+            <div class="links">
+              <a class="btn-link primary" href="https://zoupeng-ai.github.io/mysqldoctor/" target="_blank" rel="noopener" data-i18n="btnMysqlDoctor">Open MySQLDoctor &rarr;</a>
+              <a class="btn-link" href="https://github.com/zoupeng-ai/mysqldoctor" target="_blank" rel="noopener">GitHub</a>
+            </div>
+          </article>
         </div>
       </section>
 
@@ -1072,7 +1136,7 @@
           heroDesc: '零依赖 CLI、零上传浏览器工作台、Open Agentic Web MVP 0.3 协作站点与可验签知识包 —— 让合同、密钥与账单数据始终留在本地设备。',
           statOffline: '100% 离线零上传',
           statCdn: '零外链 CDN 与追踪器',
-          statTools: '开源仓库 · 43 个在线站点 · 13 套商业包（44 离线 HTML）',
+          statTools: '开源仓库 · 47 个在线站点 · 13 套商业包（44 离线 HTML）',
           statLicense: '宽松开源协议',
           secFreelancer: '自由职业与独立开发上线套件（ContractLens → WorkProof → InvoiceCraft → ShipLegal）',
           secFreelancerSub: '从签约前合同防坑体检、SHA-256 Git 交付工时证明、多币种开票，到 GDPR/CCPA/PIPL 上线合规与开源声明的全流程零上传闭环。',
@@ -1104,6 +1168,10 @@
           tagDmarc: 'SPF / DKIM / DMARC',
           tagRbac: 'K8s RBAC 提权图',
           tagSsh: 'OpenSSH CIS 与密钥审计',
+          tagPg: 'PostgreSQL OOM 与 HBA',
+          tagNetPol: 'K8s 零信任与防 IMDS',
+          tagRedis: 'Redis / Valkey 防 OOM',
+          tagMysql: 'MySQL / InnoDB 与 ACID',
           btnOpenAuditor: '打开合同体检台 →',
           btnOpenWorkProof: '打开交付证明台 →',
           btnInvoiceApp: '打开发票台账 →',
@@ -1132,6 +1200,10 @@
           btnDmarcGuard: '打开 DMARCGuard →',
           btnRbacGuard: '打开 RBACGuard →',
           btnSshDoctor: '打开 SSHDoctor →',
+          btnPgDoctor: '打开 PGDoctor →',
+          btnNetPolGuard: '打开 NetPolGuard →',
+          btnRedisDoctor: '打开 RedisDoctor →',
+          btnMysqlDoctor: '打开 MySQLDoctor →',
           btnOpenLocalPulse: '打开本地助手 →',
           btnOpenTaskForge: '打开评测基准 →',
           btnLiveAgent: '访问智能体站点 →',
@@ -1181,6 +1253,10 @@
           descDmarcGuard: '零依赖邮件与 DNS 安全审计器（18 条 RFC 规则）：展开 SPF 10 次查询预算、纯 JS 解码 ASN.1 DER RSA/Ed25519 DKIM 公钥并审计 DMARC、MTA-STS 与 CAA 记录。',
           descRbacGuard: '零依赖 Kubernetes RBAC 提权链与攻击图审计器（18 条规则）：拦截 cluster-admin 绑定、pods/exec、通配符 Secrets 与 escalate/bind/impersonate 提权链并生成最小权限 YAML。',
           descSshDoctor: '零依赖 OpenSSH sshd_config、~/.ssh/config 与 RFC 4253 二进制 authorized_keys CIS 审计器（18 条规则）：精确解码 RSA/Ed25519 密钥位长并拦截弱算法、root 登录与转发风险。',
+          descPgDoctor: '零依赖 PostgreSQL postgresql.conf + pg_hba.conf 安全、OOM 内存账本与 WAL 调优审计器（18 条规则 PG001–PG018），内置硬件感知 Grade A+ PGTune 生成器。',
+          descNetPolGuard: '零依赖 Kubernetes NetworkPolicy 零信任隔离、云元数据 IMDS SSRF（169.254.169.254）与 DNS 断网陷阱审计器（16 条规则 NP001–NP016），一键生成零信任三件套 YAML。',
+          descRedisDoctor: '零依赖 Redis & Valkey redis.conf + users.acl 安全、CoW Fork OOM 内存核算与延迟审计器（18 条规则 RD001–RD018），支持按场景生成 Grade A+ 加固配置。',
+          descMysqlDoctor: '零依赖 MySQL 8.0/8.4 & MariaDB my.cnf 安全、InnoDB 线程 OOM 炸弹与双 1 ACID 持久性审计器（18 条规则 MY001–MY018），内置硬件感知 Grade A+ 调优器。',
           descSentry: '接入 @sentry/node gen_ai.* Span 的多步发布分诊 AI Agent，直观暴露 >10 倍重试 Token 膨胀、静默 __proto__ 篡改与提示注入拦截。',
           descVeriGate: '基于 Atlassian Forge、Rovo Agent、Skills 与 MCP 的合规发布门禁、Teamwork Graph 审计器、职责分离校验与 SHA-256 证据账本。',
           descDealPulse: '面向企业商业团队的续约健康评分、法务/财务 SLA 瓶颈追踪、Rovo Agent + MCP 服务与高管简报自动化工具。',
